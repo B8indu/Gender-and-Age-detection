@@ -59,10 +59,15 @@ pip install argparse
 ├── opencv_face_detector_uint8.pb
 
 ├── age_deploy.prototxt
+
 ├── age_net.caffemodel
+
 ├── gender_deploy.prototxt
+
 ├── gender_net.caffemodel
+
 ├── detect.py
+
 ├── sample images
 
 📄 File Description
